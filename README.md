@@ -32,6 +32,10 @@ The name comes from Hermann Hesse's novel, in which the fictional Glass Bead Gam
 
 This repo is a continuation of Glass-Bead-Game-2 (the 2024 app, still a private repo), branched with full history. The purpose of this repo is to try expanding the app with Claude Code's help.
 
+## Feedback
+
+Questions, bug reports and suggestions: **[feedback@sohl.com](mailto:feedback@sohl.com?subject=Feedback%3A%20Glass%20Bead%20Game%20III)**. Support page and manual: [sohl.com/apps/glass-bead-game-iii](https://www.sohl.com/apps/glass-bead-game-iii/).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
